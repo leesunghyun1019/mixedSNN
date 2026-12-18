@@ -155,7 +155,7 @@ python select_tau.py \
 
 **예산은 얼마로 정하나요?** 모든 레이어에 같은 τ를 쓸 때의 비용을 기준으로 고르면, 같은 비용의 균일 τ 모델과 비교할 수 있습니다.
 
-| 균일 τ | 저장 용량 (Mbit, 공통) | BitOPs (×10⁹), CIFAR-10 / Tiny ImageNet | BitOPs (×10⁹), ImageNet |
+| 균일 τ | 저장 용량 (Mbit, 공통) | ACEv2 (×10⁹), CIFAR-10 / Tiny ImageNet | ACEv2 (×10⁹), ImageNet |
 |---|---|---|---|
 | 1 | 1.221 | 0.307 | 0.939 |
 | 2 | 2.442 | 0.315 | 0.965 |
