@@ -131,7 +131,7 @@ CUDA_VISIBLE_DEVICES=0,1 python train_search.py \
 
 ### 3-2. Select
 
-저장 용량(Mbit), 연산량(×10⁹ BitOPs) 중 하나 또는 둘 다 예산으로 줍니다. GPU 없이 몇 초면 끝납니다.
+저장 용량(Mbit), 연산량(×10⁹ ACEv2) 중 하나 또는 둘 다 예산으로 줍니다. GPU 없이 몇 초면 끝납니다.
 
 ```bash
 # 저장 용량 기준
@@ -149,7 +149,7 @@ python select_tau.py \
 
 ```
   Total storage: 2.423 Mbit / 2.44 Mbit (99.3%)
-  Total BitOPs:  0.3731 ×10^9
+  Total ACEv2:  0.3731 ×10^9
   τ_list = [4, 5, 5, 3, 5, 4, 4, 3, 3, 4, 2, 3, 5, 1, 1, 1]
 ```
 
