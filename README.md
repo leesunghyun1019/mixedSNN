@@ -129,7 +129,7 @@ CUDA_VISIBLE_DEVICES=0,1 python train_search.py \
 
 학습 데이터를 반으로 나눠 가중치와 τ 선호도를 각각 학습합니다. 이 단계의 `val acc`는 나머지 절반으로 잰 값이므로 최종 정확도로 쓰지 마세요.
 
-### 3-2. Select
+### 3-2. Select (Phase 2)
 
 저장 용량(Mbit), 연산량(×10⁹ ACEv2) 중 하나 또는 둘 다 예산으로 줍니다. GPU 없이 몇 초면 끝납니다.
 
@@ -169,7 +169,7 @@ python select_tau.py \
 τ=1 행이 가능한 최솟값입니다. 예산이 이보다 작으면 `Infeasible` 오류가 납니다.
 비용은 binary conv 16개만 계산하며 첫 conv, downsample, FC 레이어는 포함하지 않습니다.
 
-### 3-3. Retrain
+### 3-3. Retrain (Phase 3) 
 
 3-2에서 나온 `τ_list` 16개를 `--tau-list`에 그대로 넣습니다.
 
